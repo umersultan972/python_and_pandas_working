@@ -1,0 +1,13 @@
+,parch,fare,embarked,class,who,adult_male
+0,0,7.25,S,Third,man,True
+1,0,71.28,C,First,woman,False
+2,0,7.93,S,Third,woman,False
+3,0,53.1,S,First,woman,False
+4,0,8.05,S,Third,man,True
+5,0,8.46,Q,Third,man,True
+6,0,51.86,S,First,man,True
+7,1,21.08,S,Third,child,False
+8,2,11.13,S,Third,woman,False
+9,0,30.07,C,Second,child,False
+10,1,16.7,S,Third,child,False
+11,0,26.55,S,First,woman,False
